@@ -34,11 +34,11 @@ pgp_broccatelli,float,high,Predicted probability of P-glycoprotein inhibition
 sr_are,float,high,Predicted probability of toxicity-related interaction with stress response antioxidant response element
 sr_atad5,float,high,Predicted probability of toxicity-related interaction with stress response ATAD5
 sr_hse,float,high,Predicted probability of toxicity-related interaction with stress response heat shock element
-sr_mmp,float,high,Predicted probability of toxicity-related interaction with stress response metalloproteinases
+sr_mmp,float,high,Predicted probability of disrupting mitochondrial membrane potential (Tox21 SR-MMP)
 sr_p53,float,high,Predicted probability of toxicity-related interaction with stress response p53
 skin_reaction,float,high,Predicted probability of skin reaction
 herg,float,high,Predicted probability of hERG blocking (cardiotoxicity)
-caco2_wang,float,high,Predicted Caco-2 cell effective permeability in log10-6 cm/s
+caco2_wang,float,high,Predicted Caco-2 cell effective permeability in log10(cm/s)
 clearance_hepatocyte_az,float,high,Predicted clearance in hepatocytes in uL/min/106 cells
 clearance_microsome_az,float,high,Predicted clearance in microsomes in uL/min/mg
 half_life_obach,float,high,Predicted half-life in hours
