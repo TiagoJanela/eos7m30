@@ -1,6 +1,6 @@
 Identifier: eos7m30
 Slug: admet-ai-exact
-Status: Ready
+Status: In maintenance
 Title: ADMET properties prediction
 Description: Profiles a compound across the 41 ADMET endpoints of the 
   Therapeutics Data Commons collection (v0.4.1), 31 of them classification tasks
